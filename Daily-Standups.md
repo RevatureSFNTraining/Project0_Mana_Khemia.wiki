@@ -17,7 +17,7 @@
 * Struggles: NA
 * Plans: Starting Project 0
 ### Rodolfo
-* Update: 
+* Update: Got Kanban board set up
 * Struggles: 
 * Plans: 
 ### Johnnie
