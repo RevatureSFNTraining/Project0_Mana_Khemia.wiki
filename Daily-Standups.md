@@ -1,9 +1,9 @@
 # Dec 7th, 2021
 
 ### Zain
-* Update: 
-* Struggles: 
-* Plans: 
+* Update: Started Github repository and associated projects and wiki
+* Struggles: Broke Github's markdown???? I can't bold anything, need to review that
+* Plans: Review Github wiki tools so I can make this actually look nice
 ### Payal
 * Update: 
 * Struggles: 
