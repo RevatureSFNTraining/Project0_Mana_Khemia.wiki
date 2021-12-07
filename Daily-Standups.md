@@ -17,7 +17,7 @@
 * Struggles: NA
 * Plans: Starting Project 0
 ### Rodolfo
-* Update: Kanban board set up
+* Update: Wiki set up
 * Struggles: RevaturePro log in issue
 * Plans: Start Project0
 ### Johnnie
