@@ -21,6 +21,6 @@
 * Struggles: 
 * Plans: 
 ### Johnnie
-* Update: 
-* Struggles: 
-* Plans: 
+* Update: Participated in standup
+* Struggles: NA
+* Plans: Review HR assignments
