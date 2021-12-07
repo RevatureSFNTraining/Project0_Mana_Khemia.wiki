@@ -14,7 +14,7 @@
 * Plans: 
 ### Conner
 * Update: Getting everything set up
-* Struggles: 
+* Struggles: NA
 * Plans: Starting Project 0
 ### Rodolfo
 * Update: 
