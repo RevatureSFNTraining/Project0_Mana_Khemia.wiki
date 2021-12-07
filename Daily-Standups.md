@@ -23,4 +23,4 @@
 ### Johnnie
 * Update: Participated in daily standup, set up tools; Github-Kanban.
 * Struggles: NA
-* Plans: Review RevaturePro tasks, Javascript video in revaturePro, and started Project0
+* Plans: Review RevaturePro tasks, View Javascript video in RevaturePro, and start Project0
