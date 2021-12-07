@@ -9,9 +9,9 @@
 * Struggles: 
 * Plans: 
 ### Steve
-* Update: 
-* Struggles: 
-* Plans: 
+* Update: opened accounts with github and trailhead
+* Struggles: none
+* Plans: start trailhead and Kanban board
 ### Conner
 * Update: Getting everything set up
 * Struggles: NA
