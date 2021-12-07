@@ -1,3 +1,5 @@
+# Dec 7th, 2021
+
 ### Zain
 * Update: 
 * Struggles: 
