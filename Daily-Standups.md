@@ -1,4 +1,4 @@
 ### Zain
-**Update: **
-**Struggles: **
-**Plans: **
+* Update: 
+* Struggles: 
+* Plans: 
