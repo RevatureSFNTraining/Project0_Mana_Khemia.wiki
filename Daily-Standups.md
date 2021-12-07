@@ -24,3 +24,6 @@
 * Update: Participated in daily standup, set up tools; Github-Kanban.
 * Struggles: NA
 * Plans: Review RevaturePro tasks, View Javascript video in RevaturePro, and start Project0
+
+
+![Granblue Fantasy sticker: 'Good Work!'](https://imgur.com/mdWWRks)
