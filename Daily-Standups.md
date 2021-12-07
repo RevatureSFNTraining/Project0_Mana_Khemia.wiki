@@ -5,9 +5,9 @@
 * Struggles: Broke Github's markdown???? I can't bold anything, need to review that
 * Plans: Review Github wiki tools so I can make this actually look nice
 ### Payal
-* Update: 
-* Struggles: 
-* Plans: 
+* Update: Participated in Standup for the first time
+* Struggles: NA
+* Plans: to start working on project 0
 ### Steve
 * Update: opened accounts with github and trailhead
 * Struggles: none
@@ -17,7 +17,7 @@
 * Struggles: NA
 * Plans: Starting Project 0
 ### Rodolfo
-* Update: Started Project0 wiki
+* Update: Kanban board set up
 * Struggles: Logging into RevaturePro issue
 * Plans: Start Project0
 ### Johnnie
