@@ -21,6 +21,6 @@
 * Struggles: RevaturePro log in issue
 * Plans: Start Project0
 ### Johnnie
-* Update: Participated in standup
+* Update: Participated in daily standup, set up tools; Github-Kanban.
 * Struggles: NA
-* Plans: Review HR assignments
+* Plans: Review RevaturePro tasks, Javascript video in revaturePro, and started Project0
