@@ -13,9 +13,9 @@
 * Struggles: none
 * Plans: start trailhead and Kanban board
 ### Conner
-* Update: Getting everything set up
-* Struggles: NA
-* Plans: Starting Project 0
+* Update: Setting up VSCode with Salesforce, reviewing notes
+* Struggles: sfdx needs admin privileges
+* Plans: Finish setting up and start Project 0
 ### Rodolfo
 * Update: Wiki set up
 * Struggles: Last problem of Froggy challenge
