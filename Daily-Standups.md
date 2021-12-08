@@ -21,9 +21,8 @@
 * Struggles: Last problem of Froggy challenge
 * Plans: Start Project0
 ### Johnnie
-* Update: Participated in daily standup, set up tools; Github-Kanban.
-* Struggles: NA
-* Plans: Review RevaturePro tasks, View Javascript video in RevaturePro, and start Project0
-
+* Update:-Set up branches, organized notes, reviewed JavaScript course
+* Struggled: With setting up branches
+* Plans:-To review how to use github, and start project 0
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
