@@ -17,7 +17,7 @@
 * Struggles: sfdx needs admin privileges
 * Plans: Finish setting up and start Project 0
 ### Rodolfo
-* Update: Wiki set up
+* Update: Branch set up
 * Struggles: Last problem of Froggy challenge
 * Plans: Start Project0
 ### Johnnie
