@@ -10,7 +10,7 @@
 * Plans: Review revaturePro notes, start working on the first part of project 0
 ### Steve
 * Update: reviewed study guide JavaScript
-* Struggles: time management
+* Struggles: setting up a study plan
 * Plans: start project 0
 ### Conner
 * Update: Setting up VSCode with Salesforce, reviewing notes
