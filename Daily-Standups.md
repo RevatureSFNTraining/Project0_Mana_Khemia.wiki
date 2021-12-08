@@ -5,9 +5,9 @@
 * Struggles: Finding a use for CSS flexboxes in our sample webpage we made
 * Plans: Start P0 wireframe, review CSS styling
 ### Payal
-* Update: Participated in Standup for the first time
-* Struggles: NA
-* Plans: to start working on project 0
+* Update: just creating a new branch for the first time.
+* Struggles: learning javascript in detail.
+* Plans: Review revaturePro notes, start working on the first part of project 0
 ### Steve
 * Update: reviewed study guide JavaScript
 * Struggles: time management
