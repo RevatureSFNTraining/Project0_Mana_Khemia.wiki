@@ -1,9 +1,9 @@
-# Dec 7th, 2021
+# Dec 8th, 2021
 
 ### Zain
-* Update: Started Github repository and associated projects and wiki
-* Struggles: Broke Github's markdown???? I can't bold anything, need to review that
-* Plans: Review Github wiki tools so I can make this actually look nice
+* Update: Organized notes and refreshed on Javascript
+* Struggles: Finding a use for CSS flexboxes in our sample webpage we made
+* Plans: Start P0 wireframe, review CSS styling
 ### Payal
 * Update: Participated in Standup for the first time
 * Struggles: NA
