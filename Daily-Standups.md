@@ -18,7 +18,7 @@
 * Plans: Starting Project 0
 ### Rodolfo
 * Update: Wiki set up
-* Struggles: RevaturePro log in issue
+* Struggles: Last problem of Froggy challenge
 * Plans: Start Project0
 ### Johnnie
 * Update: Participated in daily standup, set up tools; Github-Kanban.
