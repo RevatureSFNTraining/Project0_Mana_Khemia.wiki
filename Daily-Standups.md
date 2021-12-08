@@ -9,9 +9,9 @@
 * Struggles: NA
 * Plans: to start working on project 0
 ### Steve
-* Update: opened accounts with github and trailhead
-* Struggles: none
-* Plans: start trailhead and Kanban board
+* Update: reviewed study guide JavaScript
+* Struggles: time management
+* Plans: start project 0
 ### Conner
 * Update: Setting up VSCode with Salesforce, reviewing notes
 * Struggles: sfdx needs admin privileges
