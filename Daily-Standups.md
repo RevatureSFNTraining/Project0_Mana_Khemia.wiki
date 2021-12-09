@@ -19,7 +19,7 @@
 ### Rodolfo
 * Update: Wireframe finished
 * Struggles: Pushing wireframe to branch
-* Plans: Start Project0
+* Plans: LWC
 ### Johnnie
 * Update:-Set up branches, organized notes, reviewed JavaScript course
 * Struggled: With setting up branches
