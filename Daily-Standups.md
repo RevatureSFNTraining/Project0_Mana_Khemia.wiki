@@ -17,7 +17,7 @@
 * Struggles: sfdx needs admin privileges
 * Plans: Finish setting up and start Project 0
 ### Rodolfo
-* Update: Branch set up
+* Update: Wireframe finished
 * Struggles: Last problem of Froggy challenge
 * Plans: Start Project0
 ### Johnnie
