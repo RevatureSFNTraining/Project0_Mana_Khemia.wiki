@@ -5,9 +5,9 @@
 * Struggles: I basically end up brute-forcing CSS, need to work on being quicker and actually understanding it
 * Plans: Study LWC and begin actual work on project 0
 ### Payal
-* Update: just creating a new branch for the first time.
-* Struggles: learning javascript in detail.
-* Plans: Review revaturePro notes, start working on the first part of project 0
+* Update: Created Wireframe
+* Struggles: creating project in VScode for sfdx
+* Plans: to start learning LWC.
 ### Steve
 * Update: reviewed study guide JavaScript
 * Struggles: setting up a study plan
