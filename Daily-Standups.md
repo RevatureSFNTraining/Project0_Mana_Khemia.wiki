@@ -21,8 +21,9 @@
 * Struggles: Pushing wireframe to branch
 * Plans: LWC
 ### Johnnie
-* Update:-Set up branches, organized notes, reviewed JavaScript course
-* Struggled: With setting up branches
-* Plans:-To review how to use github, and start project 0
+Update:-Completed lwc and other trailheads, reviewed how github works with VS code, set up Salesforce extension in VS code
+Struggled: Fully Understanding LWC
+Plans: Revisit lwc, finish wireframe, start coding Project 0
+
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
