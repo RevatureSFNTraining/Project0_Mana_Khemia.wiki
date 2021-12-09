@@ -13,9 +13,9 @@
 * Struggles: spending too much time looking for documentation
 * Plans: reading lwc docs
 ### Conner
-* Update: Setting up VSCode with Salesforce, reviewing notes
-* Struggles: sfdx needs admin privileges
-* Plans: Finish setting up and start Project 0
+* Update: Started wireframe and did some pre-learning research on LWCs
+* Struggles: Scrapped my first wireframe, I didn't like it and was too complicated
+* Plans: Finish wireframe and start learning LWCs
 ### Rodolfo
 * Update: Wireframe finished
 * Struggles: Pushing wireframe to branch
