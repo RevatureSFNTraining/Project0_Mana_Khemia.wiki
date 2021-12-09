@@ -18,7 +18,7 @@
 * Plans: Finish setting up and start Project 0
 ### Rodolfo
 * Update: Wireframe finished
-* Struggles: Last problem of Froggy challenge
+* Struggles: Pushing wireframe to branch
 * Plans: Start Project0
 ### Johnnie
 * Update:-Set up branches, organized notes, reviewed JavaScript course
