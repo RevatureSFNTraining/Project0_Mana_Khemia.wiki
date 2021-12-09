@@ -1,9 +1,9 @@
-# Dec 8th, 2021
+# Dec 9th, 2021
 
 ### Zain
-* Update: Organized notes and refreshed on Javascript
-* Struggles: Finding a use for CSS flexboxes in our sample webpage we made
-* Plans: Start P0 wireframe, review CSS styling
+* Update: Created wireframe for project 0
+* Struggles: I basically end up brute-forcing CSS, need to work on being quicker and actually understanding it
+* Plans: Study LWC and begin actual work on project 0
 ### Payal
 * Update: just creating a new branch for the first time.
 * Struggles: learning javascript in detail.
