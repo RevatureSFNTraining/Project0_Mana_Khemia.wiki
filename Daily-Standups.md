@@ -9,9 +9,9 @@
 * Struggles: creating project in VScode for sfdx
 * Plans: to start learning LWC.
 ### Steve
-* Update: reviewed study guide JavaScript
-* Struggles: setting up a study plan
-* Plans: start project 0
+* Update: completed wireframe
+* Struggles: spending too much time looking for documentation
+* Plans: reading lwc docs
 ### Conner
 * Update: Setting up VSCode with Salesforce, reviewing notes
 * Struggles: sfdx needs admin privileges
