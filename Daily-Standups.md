@@ -13,9 +13,9 @@
 * Struggles: spending too much time looking for documentation
 * Plans: reading lwc docs
 ### Conner
-* Update: Started wireframe and did some pre-learning research on LWCs
-* Struggles: Scrapped my first wireframe, I didn't like it and was too complicated
-* Plans: Finish wireframe and start learning LWCs
+* Update: Finished wireframe and started learning the LWC OSS Framework
+* Struggles: Looking for the zoom recording link
+* Plans: Finish setting up environment and start work on project 0
 ### Rodolfo
 * Update: Started LWC
 * Struggles: Pushing LWC boilerplate code to branch
