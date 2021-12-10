@@ -5,8 +5,8 @@
 * Struggles: Adding dynamic styling with LWC
 * Plans: Study LWC and begin actual work on project 0
 ### Payal
-* Update: Created Wireframe
-* Struggles: creating project in VScode for sfdx
+* Update: Uploaded wireframe in GitHub and started working on project 0.
+* Struggles: In looking for documentation for the project.
 * Plans: to start learning LWC.
 ### Steve
 * Update: completed wireframe
