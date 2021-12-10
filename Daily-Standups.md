@@ -1,8 +1,8 @@
-# Dec 9th, 2021
+# Dec 10th, 2021
 
 ### Zain
-* Update: Created wireframe for project 0
-* Struggles: I basically end up brute-forcing CSS, need to work on being quicker and actually understanding it
+* Update: Started some minor work on Project 0, visual assets and things like that
+* Struggles: Adding dynamic styling with LWC
 * Plans: Study LWC and begin actual work on project 0
 ### Payal
 * Update: Created Wireframe
