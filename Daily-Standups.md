@@ -9,9 +9,10 @@
 * Struggles: In looking for documentation for the project.
 * Plans: to start learning LWC.
 ### Steve
-* Update: completed wireframe
-* Struggles: spending too much time looking for documentation
-* Plans: reading lwc docs
+* Update: reading  through study guide 
+* Struggles: understanding new lwc concepts 
+* Plans: Project0, study for QC, lwc,
+
 ### Conner
 * Update: Finished wireframe and started learning the LWC OSS Framework
 * Struggles: Looking for the zoom recording link
