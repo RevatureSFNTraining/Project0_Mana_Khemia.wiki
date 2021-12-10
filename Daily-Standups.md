@@ -17,9 +17,9 @@
 * Struggles: Scrapped my first wireframe, I didn't like it and was too complicated
 * Plans: Finish wireframe and start learning LWCs
 ### Rodolfo
-* Update: Wireframe finished
-* Struggles: Pushing wireframe to branch
-* Plans: LWC
+* Update: Started LWC
+* Struggles: Pushing LWC boilerplate code to branch
+* Plans: Start editing LWC
 ### Johnnie
 * Update: Completed lwc and other trailheads, reviewed how github works with VS code, set up Salesforce extension in VS code
 * Struggles: Fully Understanding LWC
