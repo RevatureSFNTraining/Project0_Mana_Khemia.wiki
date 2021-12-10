@@ -21,9 +21,9 @@
 * Struggles: Pushing LWC boilerplate code to branch
 * Plans: Start editing LWC
 ### Johnnie
-* Update: Completed lwc and other trailheads, reviewed how github works with VS code, set up Salesforce extension in VS code
-* Struggles: Fully Understanding LWC
-* Plans: Revisit lwc, finish wireframe, start coding Project 0
+* Update: Updated wireframe to git, understand lwc more and created lwc component for my project0
+* Struggles: Completing daily challenges within given timeframes, and understanding how to create lwc styles
+* Plans: Revisited JS to gain a better understanding on it 
 
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
