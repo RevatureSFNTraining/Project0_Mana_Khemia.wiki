@@ -5,9 +5,9 @@
 * Struggles: Refining work on project 0, adding most of the functionality
 * Plans: Study LWC and refine work on project 0
 ### Payal
-* Update: Uploaded wireframe in GitHub and started working on project 0.
-* Struggles: In looking for documentation for the project.
-* Plans: to start learning LWC.
+* Update: Started working on Project0 and uploaded on github branch.
+* Struggles: In managing time for reviewing the last week materials.
+* Plans: do some proper css styling in my home page.
 ### Steve
 * Update: reading  through study guide 
 * Struggles: understanding new lwc concepts 
