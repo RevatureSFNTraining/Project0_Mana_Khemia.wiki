@@ -17,8 +17,8 @@
 * Struggles: Looking for the zoom recording link
 * Plans: Do some condition rendering on the body for the different "pages"
 ### Rodolfo
-* Update: Started LWC
-* Struggles: Pushing LWC boilerplate code to branch
+* Update: Started homepage
+* Struggles: Pushing code to github
 * Plans: Start editing LWC
 ### Johnnie
 * Update Reviewed topics discussed in previous week
