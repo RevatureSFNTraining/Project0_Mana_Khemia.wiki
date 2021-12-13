@@ -12,11 +12,10 @@
 * Update: reading  through study guide 
 * Struggles: understanding new lwc concepts 
 * Plans: Project0, study for QC, lwc,
-
 ### Conner
-* Update: Finished wireframe and started learning the LWC OSS Framework
+* Update: Started working on project 0, studied for assessments
 * Struggles: Looking for the zoom recording link
-* Plans: Finish setting up environment and start work on project 0
+* Plans: Do some condition rendering on the body for the different "pages"
 ### Rodolfo
 * Update: Started LWC
 * Struggles: Pushing LWC boilerplate code to branch
