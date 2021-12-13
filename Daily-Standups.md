@@ -19,7 +19,7 @@
 ### Rodolfo
 * Update: Started homepage
 * Struggles: Pushing code to github
-* Plans: Start editing LWC
+* Plans: Styling homepage
 ### Johnnie
 * Update Reviewed topics discussed in previous week
 * Struggles: Couldn't find recording link, not understanding css in lwc
