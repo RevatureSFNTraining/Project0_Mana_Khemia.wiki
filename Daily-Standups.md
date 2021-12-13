@@ -21,9 +21,9 @@
 * Struggles: Pushing LWC boilerplate code to branch
 * Plans: Start editing LWC
 ### Johnnie
-* Update: Updated wireframe to github, created lwc component for my project0, Revisited JS to gain a better understanding on it 
-* Struggles: Completing daily challenges within given timeframes, and understanding how to create lwc styles
-* Plans: Finish reviewing JS and lwc styles. Prepare for QC
+* Update Reviewed topics discussed in previous week
+* Struggles: Couldn't find recording link, not understanding css in lwc
+* Plans: To finish Project 0 and read on CSS in lwc
 
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
