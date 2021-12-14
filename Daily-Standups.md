@@ -1,8 +1,8 @@
-# Dec 13th, 2021
+# Dec 14th, 2021
 
 ### Zain
-* Update: Started work on project 0, basic layout things
-* Struggles: Refining work on project 0, adding most of the functionality
+* Update: I did alright on the assessments and one-on-ones
+* Struggles: I didn't do as well as I wanted to on the assessments
 * Plans: Study LWC and refine work on project 0
 ### Payal
 * Update: Started working on Project0 and uploaded on github branch.
