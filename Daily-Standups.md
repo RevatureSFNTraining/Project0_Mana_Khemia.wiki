@@ -21,9 +21,8 @@
 * Struggles: None
 * Plans: Finish all pages and start styling
 ### Johnnie
-* Update Reviewed topics discussed in previous week
-* Struggles: Couldn't find recording link, not understanding css in lwc
-* Plans: To finish Project 0 and read on CSS in lwc
-
+* Update Didn't do well on JavaScript Assessments, reviewed JavaScript
+* Struggles: Need to improve on assessments
+* Plans: Review last week's videos, and notes, work on homepage.
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
