@@ -17,9 +17,9 @@
 * Struggles: Looking for the zoom recording link
 * Plans: Do some condition rendering on the body for the different "pages"
 ### Rodolfo
-* Update: Started homepage
-* Struggles: Pushing code to github
-* Plans: Styling homepage
+* Update: Resolved error pushing code to Github and I'm continuing homepage
+* Struggles: None
+* Plans: Finish all pages and start styling
 ### Johnnie
 * Update Reviewed topics discussed in previous week
 * Struggles: Couldn't find recording link, not understanding css in lwc
