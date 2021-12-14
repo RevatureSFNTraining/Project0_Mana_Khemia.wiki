@@ -5,9 +5,9 @@
 * Struggles: I didn't do as well as I wanted to on the assessments
 * Plans: Study LWC and refine work on project 0
 ### Payal
-* Update: Started working on Project0 and uploaded on github branch.
-* Struggles: In managing time for reviewing the last week materials.
-* Plans: do some proper css styling in my home page.
+* Update: Reviewed topics discussed in the previous week, applied CSS in project0.
+* Struggles: In cloning Github with visual studio code.
+* Plans: review LWC notes, start preparing for PD1
 ### Steve
 * Update: reading  through study guide 
 * Struggles: understanding new lwc concepts 
