@@ -9,9 +9,9 @@
 * Struggles: In cloning Github with visual studio code.
 * Plans: review LWC notes, start preparing for PD1
 ### Steve
-* Update: reading  through study guide 
-* Struggles: understanding new lwc concepts 
-* Plans: Project0, study for QC, lwc,
+* Update: 
+* Struggles:
+* Plans: 
 ### Conner
 * Update: Started working on conditional rendering and functionality project 0, studied for QC
 * Struggles: Had some trouble with passing data and using children funcitons
