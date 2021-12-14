@@ -13,9 +13,9 @@
 * Struggles: understanding new lwc concepts 
 * Plans: Project0, study for QC, lwc,
 ### Conner
-* Update: Started working on project 0, studied for assessments
-* Struggles: Looking for the zoom recording link
-* Plans: Do some condition rendering on the body for the different "pages"
+* Update: Started working on conditional rendering and functionality project 0, studied for QC
+* Struggles: Had some trouble with passing data and using children funcitons
+* Plans: Do some more conditional rendering of the the body for the different pages
 ### Rodolfo
 * Update: Resolved error pushing code to Github and I'm continuing homepage
 * Struggles: None
