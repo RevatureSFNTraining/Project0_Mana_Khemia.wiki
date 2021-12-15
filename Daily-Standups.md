@@ -17,8 +17,8 @@
 * Struggles: Sizing navigation bar
 * Plans: Start working on other components
 ### Johnnie
-* Update Worked on developing homepage
+* Update: Finished html w/slds for homepage
 * Struggles: Applying slds to html elements
-* Plans: Finish homepage with slds
+* Plans: Finish homepage with styling and study for PD1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
