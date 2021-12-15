@@ -13,9 +13,9 @@
 * Struggles: Had a double click issue in order to change pages, fixed
 * Plans: Flesh out more pages, study for PD1 cert
 ### Rodolfo
-* Update: Resolved error pushing code to Github and I'm continuing homepage
-* Struggles: None
-* Plans: Finish all pages and start styling
+* Update: Working on styling homepage
+* Struggles: Sizing navigation bar
+* Plans: Start working on other components
 ### Johnnie
 * Update Worked on developing homepage
 * Struggles: Applying slds to html elements
