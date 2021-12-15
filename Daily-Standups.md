@@ -21,8 +21,8 @@
 * Struggles: None
 * Plans: Finish all pages and start styling
 ### Johnnie
-* Update Didn't do well on JavaScript Assessments, reviewed JavaScript
-* Struggles: Need to improve on assessments
-* Plans: Review last week's videos, and notes, work on homepage.
+* Update Worked on developing homepage
+* Struggles: Applying slds to html elements
+* Plans: Finish homepage with slds
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
