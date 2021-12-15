@@ -8,10 +8,6 @@
 * Update: Reviewed topics discussed in the previous week, applied CSS in project0.
 * Struggles: In cloning Github with visual studio code.
 * Plans: review LWC notes, start preparing for PD1
-### Steve
-* Update: 
-* Struggles:
-* Plans: 
 ### Conner
 * Update: Started working on conditional rendering and functionality project 0, studied for QC
 * Struggles: Had some trouble with passing data and using children funcitons
