@@ -1,9 +1,9 @@
 # Dec 15th, 2021
 
 ### Zain
-* Update: I did alright on the assessments and one-on-ones
-* Struggles: I didn't do as well as I wanted to on the assessments
-* Plans: Study LWC and refine work on project 0
+* Update: I made a nice welcome splash screen for project 0
+* Struggles: Figuring out how to get my welcome splash screen to be able to be closed (and have the don't show box actually do something), as well as display my SVG images
+* Plans: Probably drop the welcome splash for a while as it's unnecessary and work on sidebar navigation
 ### Payal
 * Update:added CSS styles to different pages.
 * Struggles: Pushing code to github.
