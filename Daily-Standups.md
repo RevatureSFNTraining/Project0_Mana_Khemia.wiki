@@ -9,9 +9,9 @@
 * Struggles: In cloning Github with visual studio code.
 * Plans: review LWC notes, start preparing for PD1
 ### Conner
-* Update: Started working on conditional rendering and functionality project 0, studied for QC
-* Struggles: Had some trouble with passing data and using children funcitons
-* Plans: Do some more conditional rendering of the the body for the different pages
+* Update: Worked on conditional rendering and functionality for the different pages of project 0
+* Struggles: Had a double click issue in order to change pages, fixed
+* Plans: Flesh out more pages, study for PD1 cert
 ### Rodolfo
 * Update: Resolved error pushing code to Github and I'm continuing homepage
 * Struggles: None
