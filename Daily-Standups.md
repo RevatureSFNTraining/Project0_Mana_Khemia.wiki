@@ -14,7 +14,7 @@
 * Plans: Flesh out more pages, study for PD1 cert
 ### Rodolfo
 * Update: Working on styling homepage
-* Struggles: Sizing navigation bar
+* Struggles: None
 * Plans: Start working on other components
 ### Johnnie
 * Update: Finished html w/slds for homepage
