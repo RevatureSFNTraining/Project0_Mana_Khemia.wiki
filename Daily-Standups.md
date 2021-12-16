@@ -5,9 +5,9 @@
 * Struggles: Figuring out how to have my sidebars expand into more navigation
 * Plans: Develop a data model for Project 0
 ### Payal
-* Update:added CSS styles to different pages.
-* Struggles: Pushing code to github.
-* Plans: start preparing for PD1
+* Update: Added new component to project0
+* Struggles: None.
+* Plans: start preparing for PD1, start to develop a data model
 ### Conner
 * Update: Worked on conditional rendering and functionality for the different pages of project 0
 * Struggles: Had a double click issue in order to change pages, fixed
