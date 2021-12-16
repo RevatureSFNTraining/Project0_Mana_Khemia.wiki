@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Start working on other components
 ### Johnnie
-* Update: Finished html w/slds for homepage
-* Struggles: Applying slds to html elements
-* Plans: Finish homepage with styling and study for PD1
+* Update: Worked on project 0
+* Struggles: Styling homepage
+* Plans: Finish homepage with styling, create data model and study for PD1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
