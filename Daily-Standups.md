@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: start preparing for PD1, start to develop a data model
 ### Conner
-* Update: Worked on conditional rendering and functionality for the different pages of project 0
-* Struggles: Had a double click issue in order to change pages, fixed
-* Plans: Flesh out more pages, study for PD1 cert
+* Update: Worked on project 0 and looked over PD1 topics and trailheads
+* Struggles: None
+* Plans: Create org for project 0 and continue studying for PD1 cert
 ### Rodolfo
 * Update: Working on styling homepage
 * Struggles: None
