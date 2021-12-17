@@ -1,9 +1,9 @@
-# Dec 16th, 2021
+# Dec 17th, 2021
 
 ### Zain
-* Update: I made some nice sidebar navigation for Project 0
-* Struggles: Figuring out how to have my sidebars expand into more navigation
-* Plans: Develop a data model for Project 0
+* Update: I developed a mostly complete ERD for Project 0
+* Struggles: Figuring out how to have a more complex data model because mine looks far too simple at the moment
+* Plans: Continue to work to fully develop my data model
 ### Payal
 * Update: Added new component to project0
 * Struggles: None.
