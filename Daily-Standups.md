@@ -5,9 +5,9 @@
 * Struggles: Figuring out how to have a more complex data model because mine looks far too simple at the moment
 * Plans: Continue to work to fully develop my data model
 ### Payal
-* Update: Added new component to project0
-* Struggles: None.
-* Plans: start preparing for PD1, start to develop a data model
+* Update: Start designing ERD, Looked over data modeling trailhead
+* Struggles: Creating ERD.
+* Plans: To continue working through pd1 trailmixes. 
 ### Conner
 * Update: Did some trails for CRM, created org for project 0, and started ERD
 * Struggles: Figuring out ERD
