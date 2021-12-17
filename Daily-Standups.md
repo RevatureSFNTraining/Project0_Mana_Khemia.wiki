@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Start working on other components
 ### Johnnie
-* Update: Worked on project 0
-* Struggles: Styling homepage
-* Plans: Finish homepage with styling, create data model and study for PD1
+* Update: Resolved github issue, and Worked on project 0
+* Struggles: Pushing to github
+* Plans: Finish Project0 part 1&2, create data model and keep studying for PD1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
