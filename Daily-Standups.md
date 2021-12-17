@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: start preparing for PD1, start to develop a data model
 ### Conner
-* Update: Worked on project 0 and looked over PD1 topics and trailheads
-* Struggles: None
-* Plans: Create org for project 0 and continue studying for PD1 cert
+* Update: Did some trails for CRM, created org for project 0, and started ERD
+* Struggles: Figuring out ERD
+* Plans: Continue studying for PD1 cert and work on ERD
 ### Rodolfo
 * Update: Working on styling homepage
 * Struggles: None
