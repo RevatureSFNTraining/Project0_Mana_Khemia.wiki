@@ -13,7 +13,7 @@
 * Struggles: Figuring out ERD
 * Plans: Continue studying for PD1 cert and work on ERD
 ### Rodolfo
-* Update: Finished homepage and currently working on ERD diagram
+* Update: Finished homepage and currently working on ERD
 * Struggles: Figuring out all objects in ERD
 * Plans: Next steps of project0
 ### Johnnie
