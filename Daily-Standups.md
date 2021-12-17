@@ -13,9 +13,9 @@
 * Struggles: Figuring out ERD
 * Plans: Continue studying for PD1 cert and work on ERD
 ### Rodolfo
-* Update: Working on styling homepage
-* Struggles: None
-* Plans: Start working on other components
+* Update: Finished homepage and currently working on ERD diagram
+* Struggles: Figuring out all objects in ERD
+* Plans: Next steps of project0
 ### Johnnie
 * Update: Resolved github issue, and Worked on project 0
 * Struggles: Pushing to github
