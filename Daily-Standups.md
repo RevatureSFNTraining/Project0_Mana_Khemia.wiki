@@ -1,4 +1,4 @@
-# Dec 17th, 2021
+# Dec 20th, 2021
 
 ### Zain
 * Update: I developed a mostly complete ERD for Project 0
@@ -17,8 +17,8 @@
 * Struggles: Figuring out all objects in ERD
 * Plans: Next steps of project0
 ### Johnnie
-* Update: Resolved github issue, and Worked on project 0
-* Struggles: Pushing to github
-* Plans: Finish Project0 part 1&2, create data model and keep studying for PD1
+* Update: Mostly Finished Hpmepage  & ERD
+* Struggles: Creating Navigation bar
+* Plans: Create org and study for PD1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
