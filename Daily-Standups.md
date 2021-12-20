@@ -9,9 +9,9 @@
 * Struggles: Establishing relationships between objects.
 * Plans: to establish role hierarchy and multiple users. 
 ### Conner
-* Update: Did some trails for CRM, created org for project 0, and started ERD
-* Struggles: Figuring out ERD
-* Plans: Continue studying for PD1 cert and work on ERD
+* Update: Finished ERD, studied for quizzes and QC, started implementing data model in org
+* Struggles: Figuring out using objects, fields, and relationships in Salesforce org
+* Plans: Continue studying for PD1 cert and QC and continue working on implementing business in Salesforce org
 ### Rodolfo
 * Update: Finished homepage and currently working on ERD
 * Struggles: Figuring out all objects in ERD
