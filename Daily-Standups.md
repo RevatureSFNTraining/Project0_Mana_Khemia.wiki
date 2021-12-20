@@ -1,9 +1,9 @@
 # Dec 20th, 2021
 
 ### Zain
-* Update: I developed a mostly complete ERD for Project 0
-* Struggles: Figuring out how to have a more complex data model because mine looks far too simple at the moment
-* Plans: Continue to work to fully develop my data model
+* Update: Finished my ERD for Project 0
+* Struggles: Correctly implementing and making sure all the details are correct in Salesforce
+* Plans: Continue to work to fully develop my data model in Salesforce
 ### Payal
 * Update: Start designing ERD, Looked over data modeling trailhead
 * Struggles: Creating ERD.
