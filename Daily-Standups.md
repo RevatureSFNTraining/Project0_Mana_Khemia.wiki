@@ -13,9 +13,9 @@
 * Struggles: Figuring out using objects, fields, and relationships in Salesforce org
 * Plans: Continue studying for PD1 cert and QC and continue working on implementing business in Salesforce org
 ### Rodolfo
-* Update: Finished homepage and currently working on ERD
+* Update: Finished ERD and continue working on conditional rendering/user input
 * Struggles: Figuring out all objects in ERD
-* Plans: Next steps of project0
+* Plans: Org implementation
 ### Johnnie
 * Update: Mostly Finished Hpmepage  & ERD
 * Struggles: Creating Navigation bar
