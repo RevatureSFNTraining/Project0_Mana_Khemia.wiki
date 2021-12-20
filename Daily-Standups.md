@@ -5,9 +5,9 @@
 * Struggles: Correctly implementing and making sure all the details are correct in Salesforce
 * Plans: Continue to work to fully develop my data model in Salesforce
 ### Payal
-* Update: Start designing ERD, Looked over data modeling trailhead
-* Struggles: Creating ERD.
-* Plans: To continue working through pd1 trailmixes. 
+* Update: Created ERD for Project0, Reviewed last week's notes.
+* Struggles: Establishing relationships between objects.
+* Plans: to establish role hierarchy and multiple users. 
 ### Conner
 * Update: Did some trails for CRM, created org for project 0, and started ERD
 * Struggles: Figuring out ERD
