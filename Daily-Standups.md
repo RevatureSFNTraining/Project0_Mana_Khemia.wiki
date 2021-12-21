@@ -17,7 +17,7 @@
 * Struggles: None
 * Plans: Start Org implementation
 ### Johnnie
-* Update: Finished Homepage & ERD outline
+* Update: Mostly finished Homepage, studied for QC
 * Struggles: Adding navigation links
 * Plans: Create org and study for PD1
 
