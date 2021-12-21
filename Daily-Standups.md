@@ -1,9 +1,9 @@
 # Dec 21th, 2021
 
 ### Zain
-* Update: Finished my ERD for Project 0
-* Struggles: Correctly implementing and making sure all the details are correct in Salesforce
-* Plans: Continue to work to fully develop my data model in Salesforce
+* Update: Studied for QC and been working on implementing Project 0 in Salesforce
+* Struggles: Correctly implementing proper security levels in my Salesforce org
+* Plans: Finish security and UI levels in Salesforce
 ### Payal
 * Update: Created ERD for Project0, Reviewed last week's notes for QC.
 * Struggles: Understand security in Salesforce org.
