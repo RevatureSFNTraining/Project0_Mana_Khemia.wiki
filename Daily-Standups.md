@@ -17,8 +17,8 @@
 * Struggles: Figuring out all objects in ERD
 * Plans: Org implementation
 ### Johnnie
-* Update: Mostly Finished Hpmepage  & ERD
-* Struggles: Creating Navigation bar
+* Update: Finished Homepage & ERD outline
+* Struggles: Adding navigation links
 * Plans: Create org and study for PD1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
