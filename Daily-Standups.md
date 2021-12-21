@@ -13,9 +13,9 @@
 * Struggles: Getting used to working in Salesforce org
 * Plans: Continue studying for PD1 cert, get ready to take practice test, work on P0
 ### Rodolfo
-* Update: Finished ERD and continue working on conditional rendering/user input
-* Struggles: Figuring out all objects in ERD
-* Plans: Org implementation
+* Update: Finished conditional rendering and now working on user input
+* Struggles: None
+* Plans: Start Org implementation
 ### Johnnie
 * Update: Finished Homepage & ERD outline
 * Struggles: Adding navigation links
