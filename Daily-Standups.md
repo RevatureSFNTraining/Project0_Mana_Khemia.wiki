@@ -1,4 +1,4 @@
-# Dec 20th, 2021
+# Dec 21th, 2021
 
 ### Zain
 * Update: Finished my ERD for Project 0
@@ -9,9 +9,9 @@
 * Struggles: Establishing relationships between objects.
 * Plans: to establish role hierarchy and multiple users. 
 ### Conner
-* Update: Finished ERD, studied for quizzes and QC, started implementing data model in org
-* Struggles: Figuring out using objects, fields, and relationships in Salesforce org
-* Plans: Continue studying for PD1 cert and QC and continue working on implementing business in Salesforce org
+* Update: Studied for QC, worked on project 0
+* Struggles: Getting used to working in Salesforce org
+* Plans: Continue studying for PD1 cert, get ready to take practice test, work on P0
 ### Rodolfo
 * Update: Finished ERD and continue working on conditional rendering/user input
 * Struggles: Figuring out all objects in ERD
