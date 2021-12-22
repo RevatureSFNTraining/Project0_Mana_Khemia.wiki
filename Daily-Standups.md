@@ -1,9 +1,9 @@
 # Dec 21th, 2021
 
 ### Zain
-* Update: Studied for QC and been working on implementing Project 0 in Salesforce
-* Struggles: Correctly implementing proper security levels in my Salesforce org
-* Plans: Finish security and UI levels in Salesforce
+* Update: Studying for PD1 Exam and developing P0 data model and security in Salesforce
+* Struggles: Salesforce UI is complex and I need more time to implement it
+* Plans: Take PD1 practice exam soon and finish Salesforce implementation
 ### Payal
 * Update: Created ERD for Project0, Reviewed last week's notes for QC.
 * Struggles: Understand security in Salesforce org.
