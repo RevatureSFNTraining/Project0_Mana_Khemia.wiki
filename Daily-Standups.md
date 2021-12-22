@@ -9,9 +9,9 @@
 * Struggles: Understand security in Salesforce org.
 * Plans: Take a PD1 practice test, Work on P0.
 ### Conner
-* Update: Studied for QC, worked on project 0
+* Update: Studied data management, worked on project 0
 * Struggles: Getting used to working in Salesforce org
-* Plans: Continue studying for PD1 cert, get ready to take practice test, work on P0
+* Plans: Continue prepping for PD1 practice test, continue P0 part 2, get ready for P0 part 3
 ### Rodolfo
 * Update: Finished conditional rendering and now working on user input
 * Struggles: None
