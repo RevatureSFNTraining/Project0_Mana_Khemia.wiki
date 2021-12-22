@@ -5,9 +5,9 @@
 * Struggles: Salesforce UI is complex and I need more time to implement it
 * Plans: Take PD1 practice exam soon and finish Salesforce implementation
 ### Payal
-* Update: Created ERD for Project0, Reviewed last week's notes for QC.
+* Update: Reviewed trailhead on security, Studying for PD1.
 * Struggles: Understand security in Salesforce org.
-* Plans: To continue studying for PD1 cert. 
+* Plans: Take a PD1 practice test, Work on P0.
 ### Conner
 * Update: Studied for QC, worked on project 0
 * Struggles: Getting used to working in Salesforce org
