@@ -13,7 +13,7 @@
 * Struggles: Getting used to working in Salesforce org
 * Plans: Continue prepping for PD1 practice test, continue P0 part 2, get ready for P0 part 3
 ### Rodolfo
-* Update: Finished conditional rendering and now working on user input
+* Update: Studying for today's quiz
 * Struggles: None
 * Plans: Start Org implementation
 ### Johnnie
