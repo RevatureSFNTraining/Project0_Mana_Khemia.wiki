@@ -13,9 +13,9 @@
 * Struggles: None
 * Plans: Take PD1 practice test soon, finish up P0 part 2, and study for next week
 ### Rodolfo
-* Update: Studying for today's quiz
+* Update: Finished Notes and starting trailhead for Data Management
 * Struggles: None
-* Plans: Start Org implementation
+* Plans: Start Org implementation and PD1
 ### Johnnie
 * Update: Finished homepage, reviewed lecture notes
 * Struggles: None
