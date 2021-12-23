@@ -5,7 +5,7 @@
 * Struggles: Salesforce UI is complex and I need more time to implement it
 * Plans: Take PD1 practice exam soon and finish Salesforce implementation
 ### Payal
-* Update: Reviewed trailhead on security, Studying for PD1.
+* Update: Studying for PD1 Exam, creating data model and security in P0.
 * Struggles: Understand security in Salesforce org.
 * Plans: Take a PD1 practice test, Work on P0.
 ### Conner
