@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Start Org implementation
 ### Johnnie
-* Update: Mostly finished Homepage, studied for QC
-* Struggles: Adding navigation links
-* Plans: Create org and study for PD1
+* Update: Finished homepage, reviewed lecture notes
+* Struggles: None
+* Plans: Finish Project 0 part 2, study and take PD1.
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
