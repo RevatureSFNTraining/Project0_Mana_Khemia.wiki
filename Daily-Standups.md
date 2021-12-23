@@ -9,9 +9,9 @@
 * Struggles: Understand security in Salesforce org.
 * Plans: Take a PD1 practice test, Work on P0.
 ### Conner
-* Update: Studied data management, worked on project 0
-* Struggles: Getting used to working in Salesforce org
-* Plans: Continue prepping for PD1 practice test, continue P0 part 2, get ready for P0 part 3
+* Update: Studied notes and practiced with trailhead
+* Struggles: None
+* Plans: Take PD1 practice test soon, finish up P0 part 2, and study for next week
 ### Rodolfo
 * Update: Studying for today's quiz
 * Struggles: None
