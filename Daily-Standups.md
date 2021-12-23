@@ -1,7 +1,7 @@
-# Dec 22nd, 2021
+# Dec 23rd, 2021
 
 ### Zain
-* Update: Studying for PD1 Exam and developing P0 data model and security in Salesforce
+* Update: Studying for PD1 Exam and data visualization in Salesforce
 * Struggles: Salesforce UI is complex and I need more time to implement it
 * Plans: Take PD1 practice exam soon and finish Salesforce implementation
 ### Payal
