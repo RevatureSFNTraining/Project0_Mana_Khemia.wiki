@@ -5,9 +5,9 @@
 * Struggles: N/A, been steady progress here
 * Plans: Take PD1 practice exam today
 ### Payal
-* Update: Studying for PD1 Exam, creating data model and security in P0.
+* Update: reviewed last week's notes, Took PD1 practice test.
 * Struggles: Understand security in Salesforce org.
-* Plans: Take a PD1 practice test, Work on P0.
+* Plans: to finish up P0 part 2.
 ### Conner
 * Update: Studied notes and practiced with trailhead
 * Struggles: None
