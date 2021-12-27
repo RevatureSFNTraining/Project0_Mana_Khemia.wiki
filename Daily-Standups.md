@@ -9,9 +9,9 @@
 * Struggles: Understand security in Salesforce org.
 * Plans: to finish up P0 part 2.
 ### Conner
-* Update: Studied notes and practiced with trailhead
+* Update: Worked on P0, took first practice test of PD1, studied for quizzes
 * Struggles: None
-* Plans: Take PD1 practice test soon, finish up P0 part 2, and study for next week
+* Plans: Work more on P0
 ### Rodolfo
 * Update: Finished Notes and starting trailhead for Data Management
 * Struggles: None
