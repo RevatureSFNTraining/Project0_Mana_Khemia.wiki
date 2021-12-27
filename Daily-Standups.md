@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Start Org implementation and PD1
 ### Johnnie
-* Update: Finished homepage, reviewed lecture notes
+* Update: Worked on Project 0, studied for quizzes.
 * Struggles: None
-* Plans: Finish Project 0 part 2, study and take PD1.
+* Plans: Take practice test today, work on project 0
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
