@@ -13,9 +13,9 @@
 * Struggles: None
 * Plans: Work on P0
 ### Rodolfo
-* Update: Finished Notes and starting trailhead for Data Management
+* Update: Working on project0
 * Struggles: None
-* Plans: Start Org implementation and PD1
+* Plans: Take PD1
 ### Johnnie
 * Update: Worked on Project 0, studied for quizzes.
 * Struggles: Understanding security and org implementation
