@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Take PD1
 ### Johnnie
-* Update: Worked on Project 0, studied for quizzes.
+* Update: Worked on Project 0, took PD1.
 * Struggles: Understanding security and org implementation
-* Plans: Take practice test today, work on project 0
+* Plans: Finish Project 0
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
