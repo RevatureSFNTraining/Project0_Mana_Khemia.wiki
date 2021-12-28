@@ -1,8 +1,8 @@
-# Dec 27th, 2021
+# Dec 28th, 2021
 
 ### Zain
-* Update: Studying for PD1 Exam and data visualization in Salesforce
-* Struggles: N/A, been steady progress here
+* Update: Studying for PD1 Exam and sales/marketing in Salesforce
+* Struggles: I had an emergency spring up yesterday so I couldn't take the PD1 practice exam
 * Plans: Take PD1 practice exam today
 ### Payal
 * Update: reviewed last week's notes, Took PD1 practice test.
