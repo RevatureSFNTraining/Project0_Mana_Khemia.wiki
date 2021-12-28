@@ -9,9 +9,9 @@
 * Struggles: None
 * Plans: Continue studying for PD1 Exam, Continue working on project 0
 ### Conner
-* Update: Worked on P0, took first practice test of PD1, studied for quizzes
+* Update: Worked on P0 and 1-on-1 video and reviewed notes
 * Struggles: None
-* Plans: Work more on P0
+* Plans: Work on P0
 ### Rodolfo
 * Update: Finished Notes and starting trailhead for Data Management
 * Struggles: None
