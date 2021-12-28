@@ -5,9 +5,9 @@
 * Struggles: I had an emergency spring up yesterday so I couldn't take the PD1 practice exam
 * Plans: Take PD1 practice exam today
 ### Payal
-* Update: reviewed last week's notes, Took PD1 practice test.
-* Struggles: Understand security in Salesforce org.
-* Plans: to finish up P0 part 2.
+* Update: Worked on project 0 part 2.
+* Struggles: None
+* Plans: Continue studying for PD1 Exam, Continue working on project 0
 ### Conner
 * Update: Worked on P0, took first practice test of PD1, studied for quizzes
 * Struggles: None
