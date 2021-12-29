@@ -9,7 +9,7 @@
 * Struggles: None
 * Plans: Work on P0, Continue studying for PD1
 ### Conner
-* Update: Worked on P0 and 1-on-1 video and reviewed notes
+* Update: Worked on P0, did the challenges, and reviewed notes
 * Struggles: None
 * Plans: Work on P0
 ### Rodolfo
