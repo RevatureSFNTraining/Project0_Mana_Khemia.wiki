@@ -15,7 +15,7 @@
 ### Rodolfo
 * Update: Working on project0
 * Struggles: None
-* Plans: Take PD1
+* Plans: Finish project0
 ### Johnnie
 * Update: Worked on Project 0.
 * Struggles: Understanding security and org implementation
