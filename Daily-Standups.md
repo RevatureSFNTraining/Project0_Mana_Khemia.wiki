@@ -5,9 +5,9 @@
 * Struggles: The PD1 practice exam was hard because it mostly focused on material that we haven't had a chance to implement yet
 * Plans: Study for the PD1 practice exam
 ### Payal
-* Update: Worked on project 0 part 2.
+* Update: Worked on project 0 part 2, Reviewed notes.
 * Struggles: None
-* Plans: Continue studying for PD1 Exam, Continue working on project 0
+* Plans: Work on P0, Continue studying for PD1
 ### Conner
 * Update: Worked on P0 and 1-on-1 video and reviewed notes
 * Struggles: None
