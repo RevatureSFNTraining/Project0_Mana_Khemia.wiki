@@ -17,7 +17,7 @@
 * Struggles: None
 * Plans: Take PD1
 ### Johnnie
-* Update: Worked on Project 0, took PD1.
+* Update: Worked on Project 0.
 * Struggles: Understanding security and org implementation
 * Plans: Finish Project 0
 
