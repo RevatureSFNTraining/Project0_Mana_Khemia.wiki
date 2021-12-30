@@ -13,7 +13,7 @@
 * Struggles: None
 * Plans: Work on P0
 ### Rodolfo
-* Update: Working on project0
+* Update: Worked on project0 pt. 2
 * Struggles: None
 * Plans: Finish project0
 ### Johnnie
