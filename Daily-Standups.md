@@ -5,9 +5,9 @@
 * Struggles: N/A, steady progress here
 * Plans: Study for the PD1 exam
 ### Payal
-* Update: Worked on project 0 part 2, Reviewed notes.
+* Update: Reviewed lecture notes, Worked on Project 0, Implementing UI. 
 * Struggles: None
-* Plans: Work on P0, Continue studying for PD1
+* Plans: prepping for QC and quizzes next week, Study for PD1 Exam
 ### Conner
 * Update: Worked on P0, did the challenges, and reviewed notes
 * Struggles: None
