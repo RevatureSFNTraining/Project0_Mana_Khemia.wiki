@@ -18,7 +18,7 @@
 * Plans: Finish project0
 ### Johnnie
 * Update: Worked on Project 0.
-* Struggles: Understanding security and org implementation
+* Struggles: Understanding security implementation
 * Plans: Finish Project 0
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
