@@ -1,9 +1,9 @@
-# Dec 29th, 2021
+# Dec 30th, 2021
 
 ### Zain
-* Update: Took the PD1 practice exam
-* Struggles: The PD1 practice exam was hard because it mostly focused on material that we haven't had a chance to implement yet
-* Plans: Study for the PD1 practice exam
+* Update: Worked more on Project 0, implementing UI and security
+* Struggles: N/A, steady progress here
+* Plans: Study for the PD1 exam
 ### Payal
 * Update: Worked on project 0 part 2, Reviewed notes.
 * Struggles: None
