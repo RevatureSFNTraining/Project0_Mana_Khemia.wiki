@@ -9,8 +9,8 @@
 * Struggles: None
 * Plans: prepping for QC and quizzes next week, Study for PD1 Exam
 ### Conner
-* Update: Worked on P0, did the challenges, and reviewed notes
-* Struggles: None
+* Update: Reviewed notes
+* Struggles: I'm not feeling great, so I didn't get much done
 * Plans: Work on P0
 ### Rodolfo
 * Update: Worked on project0 pt. 2
