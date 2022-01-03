@@ -9,9 +9,9 @@
 * Struggles: None
 * Plans: To finish Project0.
 ### Conner
-* Update: Reviewed notes
-* Struggles: I'm not feeling great, so I didn't get much done
-* Plans: Work on P0
+* Update: Worked on P0
+* Struggles: None
+* Plans: Finish P0 and start working on the presentation slideshow
 ### Rodolfo
 * Update: Worked on project0 pt. 2
 * Struggles: None
