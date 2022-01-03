@@ -1,9 +1,9 @@
-# Dec 30th, 2021
+# Jan 3rd, 2022
 
 ### Zain
-* Update: Worked more on Project 0, implementing UI and security
-* Struggles: N/A, steady progress here
-* Plans: Study for the PD1 exam
+* Update: Finishing touches on project 0
+* Struggles: Some of my automation ideas aren't possible declaratively
+* Plans: Taking another PD1 practice exam today and recording my video for project 0
 ### Payal
 * Update: Reviewed lecture notes, Worked on Project 0, Implementing UI. 
 * Struggles: None
