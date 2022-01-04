@@ -10,8 +10,8 @@
 * Plans: To finish Project0, Record my video for project0 and presentation slideshow.
 ### Conner
 * Update: Worked on P0
-* Struggles: None
-* Plans: Finish P0 and start working on the presentation slideshow
+* Struggles: Deciding how process automation should be included in my business
+* Plans: Finish P0 and work on the presentation slideshow and recording
 ### Rodolfo
 * Update: Worked on project0
 * Struggles: None
