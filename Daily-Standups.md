@@ -5,9 +5,9 @@
 * Struggles: Some of my automation ideas aren't possible declaratively still
 * Plans: Taking another PD1 practice exam today and recording my video for project 0
 ### Payal
-* Update: Reviewed lecture notes for Quizzes, Worked on Project0. 
-* Struggles: None
-* Plans: To finish Project0.
+* Update: Finishing Project0. 
+* Struggles: to give a second example for some automation tools.
+* Plans: To finish Project0, Record my video for project0 and presentation slideshow.
 ### Conner
 * Update: Worked on P0
 * Struggles: None
