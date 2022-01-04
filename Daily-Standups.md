@@ -1,8 +1,8 @@
-# Jan 3rd, 2022
+# Jan 4th, 2022
 
 ### Zain
-* Update: Finishing touches on project 0
-* Struggles: Some of my automation ideas aren't possible declaratively
+* Update: Finishing touches on project 0, pretty much everything is done
+* Struggles: Some of my automation ideas aren't possible declaratively still
 * Plans: Taking another PD1 practice exam today and recording my video for project 0
 ### Payal
 * Update: Reviewed lecture notes for Quizzes, Worked on Project0. 
