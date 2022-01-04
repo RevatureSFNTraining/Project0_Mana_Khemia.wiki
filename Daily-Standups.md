@@ -13,7 +13,7 @@
 * Struggles: None
 * Plans: Finish P0 and start working on the presentation slideshow
 ### Rodolfo
-* Update: Worked on project0 pt. 2
+* Update: Worked on project0
 * Struggles: None
 * Plans: Finish project0
 
