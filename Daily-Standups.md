@@ -1,8 +1,8 @@
-# Jan 4th, 2022
+# Jan 5th, 2022
 
 ### Zain
-* Update: Finishing touches on project 0, pretty much everything is done
-* Struggles: Some of my automation ideas aren't possible declaratively still
+* Update: Finished my presentation and it went pretty well!
+* Struggles: Still haven't taken another PD1 practice exam after learning all about Apex
 * Plans: Taking another PD1 practice exam today and recording my video for project 0
 ### Payal
 * Update: Finishing Project0. 
