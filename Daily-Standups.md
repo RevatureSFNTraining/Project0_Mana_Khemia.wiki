@@ -9,9 +9,9 @@
 * Struggles: to give a second example for some automation tools.
 * Plans: To finish Project0, Record my video for project0 and presentation slideshow.
 ### Conner
-* Update: Worked on P0
-* Struggles: Deciding how process automation should be included in my business
-* Plans: Finish P0 and work on the presentation slideshow and recording
+* Update: Finished P0 and made slideshow for presentation
+* Struggles: None
+* Plans: Make P0 recording, study for PD1
 ### Rodolfo
 * Update: Worked on project0
 * Struggles: None
