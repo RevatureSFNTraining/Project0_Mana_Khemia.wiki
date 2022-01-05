@@ -5,8 +5,8 @@
 * Struggles: Still haven't taken another PD1 practice exam after learning all about Apex
 * Plans: Taking another PD1 practice exam today and recording my video for project 0
 ### Payal
-* Update: Completed Project0.
-* Struggles: to give a second example for some automation tools.
+* Update: Completed Project0 and p0 recording.
+* Struggles: None.
 * Plans: to study for PD1.
 ### Conner
 * Update: Finished P0 and made slideshow for presentation
