@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: Continue Studying Material for the week, Study for PD1.
 ### Conner
-* Update: Finished P0 and made slideshow for presentation
+* Update: Finished P0, presented, made project recording, and reviewed PD1
 * Struggles: None
-* Plans: Make P0 recording, study for PD1
+* Plans: Study PD1 and LWC content
 ### Rodolfo
 * Update: Worked on project0
 * Struggles: None
