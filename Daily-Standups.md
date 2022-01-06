@@ -13,8 +13,8 @@
 * Struggles: None
 * Plans: Study PD1 and LWC content
 ### Rodolfo
-* Update: Worked on project0
+* Update: Studying for PD1
 * Struggles: None
-* Plans: Finish project0
+* Plans: Retake PD1 practice exam
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
