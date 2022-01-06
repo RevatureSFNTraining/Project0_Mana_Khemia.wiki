@@ -1,9 +1,9 @@
-# Jan 5th, 2022
+# Jan 6th, 2022
 
 ### Zain
-* Update: Finished my presentation and it went pretty well!
+* Update: Finished my presentation and it went pretty well! Studied for PD1
 * Struggles: Still haven't taken another PD1 practice exam after learning all about Apex
-* Plans: Taking another PD1 practice exam today and recording my video for project 0
+* Plans: Taking another PD1 practice exam today or tomorrow
 ### Payal
 * Update: Completed Project0 and p0 recording.
 * Struggles: None.
