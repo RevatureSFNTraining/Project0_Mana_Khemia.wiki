@@ -13,7 +13,7 @@
 * Struggles: None
 * Plans: Study PD1 and LWC content
 ### Rodolfo
-* Update: Studying for PD1
+* Update: Studying for PD1 and QC/quizzes next week
 * Struggles: None
 * Plans: Retake PD1 practice exam
 
