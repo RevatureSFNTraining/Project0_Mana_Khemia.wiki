@@ -5,9 +5,9 @@
 * Struggles: UI is hard
 * Plans: Studying more for PD1 and taking more practice exams
 ### Payal
-* Update: Studying LWC on platform
-* Struggles: None.
-* Plans: Continue Studying Material for the week, Study for PD1.
+* Update: Studied LWC on the platform and reviewed PD1.
+* Struggles: Feeling not well need more time for PD1.
+* Plans: to take the Second practice exam for PD1.
 ### Conner
 * Update: Finished P0, presented, made project recording, and reviewed PD1
 * Struggles: None
