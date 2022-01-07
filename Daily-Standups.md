@@ -1,9 +1,9 @@
-# Jan 6th, 2022
+# Jan 7th, 2022
 
 ### Zain
-* Update: Finished my presentation and it went pretty well! Studied for PD1
-* Struggles: Still haven't taken another PD1 practice exam after learning all about Apex
-* Plans: Taking another PD1 practice exam today or tomorrow
+* Update: Studied for PD1 and took more practice exams
+* Struggles: UI is hard
+* Plans: Studying more for PD1 and taking more practice exams
 ### Payal
 * Update: Studying LWC on platform
 * Struggles: None.
