@@ -9,9 +9,9 @@
 * Struggles: Feeling not well need more time for PD1.
 * Plans: to take the Second practice exam for PD1.
 ### Conner
-* Update: Finished P0, presented, made project recording, and reviewed PD1
+* Update: Reviewed LWC trailhead and PD1 material
 * Struggles: None
-* Plans: Study PD1 and LWC content
+* Plans: Study for PD1, take practice test, schedule first PD1, and study for QC/assessments
 ### Rodolfo
 * Update: Studying for PD1 and QC/quizzes next week
 * Struggles: None
